@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #111; color: #eee; margin: 0; padding: 12px; }
+#tap-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; z-index: 100; cursor: pointer; text-align: center; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+#status { font-size: 0.9rem; color: #aaa; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.controls label { display: flex; align-items: center; gap: 4px; font-size: 0.9rem; }
+button { background: #333; color: #fff; border: 1px solid #555; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+button.secondary { background: #222; }
+button:hover { background: #444; }
+#playhead-wrap { position: relative; height: 8px; background: #222; margin: 8px 0; }
+#playhead { position: absolute; top: 0; width: 2px; height: 100%; background: #0f0; }
+.chair { margin: 8px 0; padding: 8px; background: #1a1a1a; border-radius: 6px; }
+.chair-header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 6px; font-size: 0.85rem; }
+.steps { display: flex; gap: 2px; }
+.step { width: 28px; height: 28px; background: #333; border-radius: 3px; cursor: pointer; position: relative; }
+.step.on { background: #4a4; }
+.step.current { outline: 2px solid #ff0; }
+.step::after { content: attr(data-vel); position: absolute; bottom: 1px; right: 1px; font-size: 0.6rem; color: #aaa; }
+#keys { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 8px; }
+.key { width: 36px; height: 48px; background: #eee; color: #111; display: flex; align-items: flex-end; justify-content: center; font-size: 0.7rem; cursor: pointer; border-radius: 0 0 4px 4px; user-select: none; }
+.key.black { background: #333; color: #fff; height: 32px; margin-left: -18px; z-index: 1; }
+.key.pressed { background: #8f8; }
+#punch { margin-top: 16px; font-size: 0.85rem; color: #888; }
+.missing { color: #f66; font-weight: bold; }
+.recipe-btn { font-size: 0.8rem; padding: 4px 8px; }
